@@ -29,18 +29,36 @@ void leading_zeros() {
     (void)zeros;
 }
 
+void alternate_sum() {
+    int acc = 0;
+    for (int i = 1; i <= 12; ++i) {
+        if (i % 2 == 0) acc += i; else acc -= i;
+    }
+    (void)acc;
+}
+
+void absolute_diff() {
+    int a = 41, b = 90;
+    int diff = (a > b) ? (a - b) : (b - a);
+    (void)diff;
+}
+
 extern "C" int vivid_compass();
-extern void ivory_boulder();
-extern void subtle_maple();
-extern void frost_beacon();
+extern "C" void brisk_spruce();
+extern "C" void cobalt_crescent();
+extern "C" void serene_boulder();
+extern "C" void calm_kite();
 
 int main() {
     power_of_two();
     merge_text();
     pick_max();
     leading_zeros();
-    ivory_boulder();
-    subtle_maple();
-    frost_beacon();
+    alternate_sum();
+    absolute_diff();
+    brisk_spruce();
+    cobalt_crescent();
+    serene_boulder();
+    calm_kite();
     return vivid_compass();
 }
